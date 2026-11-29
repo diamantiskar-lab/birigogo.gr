@@ -1,0 +1,213 @@
+{
+ "version": 1,
+ "titles": [
+  {
+   "id": "odyssey",
+   "gr": "ΟΔΥΣΣΕΙΑ",
+   "en": "THE ODYSSEY",
+   "agr": "ΟΜΗΡΟΣ",
+   "aen": "HOMER",
+   "icon": "https://birigogo.gr/library/icons/odyssey.png",
+   "apple": "6793947556",
+   "android": "com.DigitalInnovations.Odyssey",
+   "scheme": "birigogo-odyssey",
+   "status": "available",
+   "no": [],
+   "order": 1
+  },
+  {
+   "id": "prometheus",
+   "gr": "ΠΡΟΜΗΘΕΑΣ",
+   "en": "PROMETHEUS BOUND",
+   "agr": "ΑΙΣΧΥΛΟΣ",
+   "aen": "AESCHYLUS",
+   "icon": "https://birigogo.gr/library/icons/prometheus.png",
+   "apple": "6445824654",
+   "android": "",
+   "scheme": "birigogo-prometheus",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 10
+  },
+  {
+   "id": "persians",
+   "gr": "ΠΕΡΣΕΣ",
+   "en": "THE PERSIANS",
+   "agr": "ΑΙΣΧΥΛΟΣ",
+   "aen": "AESCHYLUS",
+   "icon": "https://birigogo.gr/library/icons/persians.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-persians",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 11
+  },
+  {
+   "id": "antigone",
+   "gr": "ΑΝΤΙΓΟΝΗ",
+   "en": "ANTIGONE",
+   "agr": "ΣΟΦΟΚΛΗΣ",
+   "aen": "SOPHOCLES",
+   "icon": "https://birigogo.gr/library/icons/antigone.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-antigone",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 20
+  },
+  {
+   "id": "oedipus",
+   "gr": "ΟΙΔΙΠΟΔΑΣ",
+   "en": "OEDIPUS REX",
+   "agr": "ΣΟΦΟΚΛΗΣ",
+   "aen": "SOPHOCLES",
+   "icon": "https://birigogo.gr/library/icons/oedipus.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-oedipus",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 21
+  },
+  {
+   "id": "medea",
+   "gr": "ΜΗΔΕΙΑ",
+   "en": "MEDEA",
+   "agr": "ΕΥΡΙΠΙΔΗΣ",
+   "aen": "EURIPIDES",
+   "icon": "https://birigogo.gr/library/icons/medea.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-medea",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 30
+  },
+  {
+   "id": "helen",
+   "gr": "ΕΛΕΝΗ",
+   "en": "HELEN",
+   "agr": "ΕΥΡΙΠΙΔΗΣ",
+   "aen": "EURIPIDES",
+   "icon": "https://birigogo.gr/library/icons/helen.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-helen",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 31
+  },
+  {
+   "id": "bacchae",
+   "gr": "ΒΑΚΧΕΣ",
+   "en": "THE BACCHAE",
+   "agr": "ΕΥΡΙΠΙΔΗΣ",
+   "aen": "EURIPIDES",
+   "icon": "https://birigogo.gr/library/icons/bacchae.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-bacchae",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 32
+  },
+  {
+   "id": "frogs",
+   "gr": "ΒΑΤΡΑΧΟΙ",
+   "en": "THE FROGS",
+   "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
+   "aen": "ARISTOPHANES",
+   "icon": "https://birigogo.gr/library/icons/frogs.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-frogs",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 40
+  },
+  {
+   "id": "peace",
+   "gr": "ΕΙΡΗΝΗ",
+   "en": "PEACE",
+   "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
+   "aen": "ARISTOPHANES",
+   "icon": "https://birigogo.gr/library/icons/peace.png",
+   "apple": "6837496436",
+   "android": "com.Birigogo.Peace",
+   "scheme": "birigogo-peace",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 41
+  },
+  {
+   "id": "plutus",
+   "gr": "ΠΛΟΥΤΟΣ",
+   "en": "PLUTUS",
+   "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
+   "aen": "ARISTOPHANES",
+   "icon": "https://birigogo.gr/library/icons/plutus.png",
+   "apple": "",
+   "android": "",
+   "scheme": "birigogo-plutus",
+   "status": "soon",
+   "no": [
+    "GR",
+    "GRC"
+   ],
+   "order": 42
+  },
+  {
+   "id": "birds",
+   "gr": "ΟΡΝΙΘΕΣ",
+   "en": "THE BIRDS",
+   "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
+   "aen": "ARISTOPHANES",
+   "icon": "https://birigogo.gr/library/icons/birds.png",
+   "apple": "1632955793",
+   "android": "com.Birigogo.Ornithes",
+   "scheme": "",
+   "status": "available",
+   "no": [],
+   "order": 999
+  }
+ ],
+ "trios": [
+  {
+   "app": "odyssey",
+   "ids": [
+    "helen",
+    "antigone",
+    "prometheus"
+   ]
+  }
+ ]
+}
