@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "titles": [
   {
    "id": "odyssey",
@@ -22,10 +22,10 @@
    "agr": "ΑΙΣΧΥΛΟΣ",
    "aen": "AESCHYLUS",
    "icon": "https://birigogo.gr/library/icons/prometheus.png",
-   "apple": "6445824654",
-   "android": "",
+   "apple": "6841659238",
+   "android": "com.Birigogo.PrometheusBound",
    "scheme": "birigogo-prometheus",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
@@ -56,10 +56,10 @@
    "agr": "ΣΟΦΟΚΛΗΣ",
    "aen": "SOPHOCLES",
    "icon": "https://birigogo.gr/library/icons/antigone.png",
-   "apple": "",
-   "android": "",
+   "apple": "6840135401",
+   "android": "com.Birigogo.Antigone",
    "scheme": "birigogo-antigone",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
@@ -73,10 +73,10 @@
    "agr": "ΣΟΦΟΚΛΗΣ",
    "aen": "SOPHOCLES",
    "icon": "https://birigogo.gr/library/icons/oedipus.png",
-   "apple": "",
-   "android": "",
+   "apple": "6841624703",
+   "android": "com.Birigogo.Oedipus",
    "scheme": "birigogo-oedipus",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
@@ -90,10 +90,10 @@
    "agr": "ΕΥΡΙΠΙΔΗΣ",
    "aen": "EURIPIDES",
    "icon": "https://birigogo.gr/library/icons/medea.png",
-   "apple": "",
-   "android": "",
+   "apple": "6841698613",
+   "android": "com.Birigogo.Medea",
    "scheme": "birigogo-medea",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
