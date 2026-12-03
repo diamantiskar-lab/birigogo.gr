@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "titles": [
   {
    "id": "odyssey",
@@ -161,7 +161,7 @@
    "apple": "6837496436",
    "android": "com.Birigogo.Peace",
    "scheme": "birigogo-peace",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
