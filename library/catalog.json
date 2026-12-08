@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "titles": [
   {
    "id": "odyssey",
@@ -124,10 +124,10 @@
    "agr": "ΕΥΡΙΠΙΔΗΣ",
    "aen": "EURIPIDES",
    "icon": "https://birigogo.gr/library/icons/bacchae.png",
-   "apple": "",
-   "android": "",
+   "apple": "6843903767",
+   "android": "com.Birigogo.Bacchae",
    "scheme": "birigogo-bacchae",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
