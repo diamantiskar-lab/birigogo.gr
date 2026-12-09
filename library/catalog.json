@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "titles": [
   {
    "id": "odyssey",
@@ -107,10 +107,10 @@
    "agr": "ΕΥΡΙΠΙΔΗΣ",
    "aen": "EURIPIDES",
    "icon": "https://birigogo.gr/library/icons/helen.png",
-   "apple": "",
-   "android": "",
+   "apple": "6844517156",
+   "android": "com.Birigogo.Helen",
    "scheme": "birigogo-helen",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
@@ -141,10 +141,10 @@
    "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
    "aen": "ARISTOPHANES",
    "icon": "https://birigogo.gr/library/icons/frogs.png",
-   "apple": "",
-   "android": "",
+   "apple": "6844712408",
+   "android": "com.Birigogo.Frogs",
    "scheme": "birigogo-frogs",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
