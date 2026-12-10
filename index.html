@@ -742,6 +742,35 @@
     }
 
     /* ─── RESPONSIVE ────────────────────────────────────── */
+
+    /* ─── COLLECTION APPS (build_apps.py) ───────────────── */
+    .poet-group { margin-bottom: 64px; }
+    .poet-name { font-family: var(--font-head); font-size: 12px; letter-spacing: 4px; color: var(--teal); text-align: center; margin-bottom: 24px; }
+    .app-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .app-card { background: rgba(255,255,255,0.03); border: 1px solid rgba(58,171,170,0.14); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+    .app-feature { position: relative; display: block; border: 0; padding: 0; margin: 0; background: #000; cursor: pointer; aspect-ratio: 1024 / 500; width: 100%; }
+    .app-feature img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .2s; }
+    .app-feature:hover img { opacity: .85; }
+    .app-shots-tag { position: absolute; right: 10px; bottom: 10px; font-family: var(--font-head); font-size: 10px; letter-spacing: 2px; color: var(--white); background: rgba(11,29,38,0.75); padding: 5px 10px; border-radius: 2px; }
+    .app-body { padding: 20px 20px 22px; display: flex; flex-direction: column; flex: 1; }
+    .app-head { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
+    .app-icon { width: 56px; height: 56px; border-radius: 12px; flex-shrink: 0; }
+    .app-title { font-family: var(--font-head); font-size: 19px; color: var(--white); margin: 0; letter-spacing: 1px; }
+    .app-kind { font-size: 12px; color: var(--teal); margin: 2px 0 0; letter-spacing: .5px; }
+    .app-promo { font-size: 14px; line-height: 1.7; color: var(--sand-dark); margin: 0 0 18px; flex: 1; }
+    .app-stores { justify-content: flex-start; gap: 10px; }
+    .app-stores .store-btn { padding: 9px 14px; }
+    .store-btn.store-soon { opacity: .4; cursor: default; pointer-events: none; }
+    .gallery { position: fixed; inset: 0; background: rgba(5,12,16,0.94); z-index: 1000; display: none; align-items: center; justify-content: center; }
+    .gallery.open { display: flex; }
+    .gallery img { max-width: 92vw; max-height: 84vh; border-radius: 4px; box-shadow: 0 10px 40px rgba(0,0,0,.6); }
+    .gallery button { position: absolute; background: none; border: 0; color: var(--sand); font-size: 34px; cursor: pointer; padding: 16px; opacity: .8; }
+    .gallery button:hover { opacity: 1; }
+    .gallery .g-close { top: 8px; right: 12px; }
+    .gallery .g-prev { left: 8px; top: 50%; transform: translateY(-50%); }
+    .gallery .g-next { right: 8px; top: 50%; transform: translateY(-50%); }
+    .gallery .g-count { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; font-family: var(--font-head); font-size: 11px; letter-spacing: 3px; color: var(--sand-dark); }
+
     @media (max-width: 900px) {
       header { padding: 14px 20px; }
       .nav-links { display: none; }
@@ -792,7 +821,7 @@
       <ul class="nav-links">
         <li><a href="#odyssey"><span class="en-text">The Odyssey</span><span class="gr-text">Η Οδύσσεια</span></a></li>
         <li><a href="#birds"><span class="en-text">The Birds</span><span class="gr-text">Οι Όρνιθες</span></a></li>
-        <li><a href="#collection"><span class="en-text">Coming Soon</span><span class="gr-text">Έρχεται</span></a></li>
+        <li><a href="#collection"><span class="en-text">Collection</span><span class="gr-text">Συλλογή</span></a></li>
       </ul>
 
       <div class="lang-toggle">
@@ -819,21 +848,6 @@
           <span class="en-text">THE ODYSSEY<br>BY HOMER</span>
           <span class="gr-text">Η ΟΔΥΣΣΕΙΑ<br>ΤΟΥ ΟΜΗΡΟΥ</span>
         </h1>
-        <div style="position:absolute; bottom:-80px; right:-90px; transform:rotate(-15deg); filter:drop-shadow(3px 6px 16px rgba(0,0,0,0.7)); z-index:10;">
-          <svg width="190" height="190" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="75" cy="75" r="70" fill="#E05A3A"/>
-            <circle cx="75" cy="75" r="63" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="5 3.5"/>
-            <text x="75" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="3" class="en-text">THE ODYSSEY</text>
-            <text x="75" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="2" class="gr-text">Η ΟΔΥΣΣΕΙΑ</text>
-            <line x1="28" y1="43" x2="122" y2="43" stroke="rgba(255,255,255,0.4)" stroke-width="0.8"/>
-            <text x="75" y="73" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">#1</text>
-            <line x1="28" y1="88" x2="122" y2="88" stroke="rgba(255,255,255,0.4)" stroke-width="0.8"/>
-            <text x="75" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#F5E6C8" letter-spacing="1" class="en-text">Entertainment</text>
-            <text x="75" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#F5E6C8" letter-spacing="0.5" class="gr-text">Ψυχαγωγία</text>
-            <text x="75" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#F5E6C8" letter-spacing="0.8" class="en-text">Greek App Store</text>
-            <text x="75" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#F5E6C8" letter-spacing="0.5" class="gr-text">στο Ελληνικό App Store</text>
-          </svg>
-        </div>
       </div>
 
       <p class="hero-subtitle-small">
@@ -891,21 +905,6 @@
               <span class="en-text">The Odyssey<br>by Homer</span>
               <span class="gr-text">Η Οδύσσεια<br>του Ομήρου</span>
             </h2>
-            <div style="transform:rotate(-12deg); flex-shrink:0; filter:drop-shadow(1px 3px 8px rgba(0,0,0,0.4));">
-              <svg width="90" height="90" viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="75" cy="75" r="70" fill="#E05A3A"/>
-                <circle cx="75" cy="75" r="63" fill="none" stroke="#fff" stroke-width="1.8" stroke-dasharray="5 3.5"/>
-                <text x="75" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="3" class="en-text">THE ODYSSEY</text>
-                <text x="75" y="36" text-anchor="middle" font-family="Georgia,serif" font-size="9" font-weight="700" fill="#fff" letter-spacing="2" class="gr-text">Η ΟΔΥΣΣΕΙΑ</text>
-                <line x1="28" y1="43" x2="122" y2="43" stroke="rgba(255,255,255,0.4)" stroke-width="0.8"/>
-                <text x="75" y="73" text-anchor="middle" font-family="Georgia,serif" font-size="44" font-weight="700" fill="#fff">#1</text>
-                <line x1="28" y1="88" x2="122" y2="88" stroke="rgba(255,255,255,0.4)" stroke-width="0.8"/>
-                <text x="75" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#F5E6C8" letter-spacing="1" class="en-text">Entertainment</text>
-                <text x="75" y="104" text-anchor="middle" font-family="Georgia,serif" font-size="10" font-weight="700" fill="#F5E6C8" letter-spacing="0.5" class="gr-text">Ψυχαγωγία</text>
-                <text x="75" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#F5E6C8" letter-spacing="0.8" class="en-text">Greek App Store</text>
-                <text x="75" y="120" text-anchor="middle" font-family="Georgia,serif" font-size="8" fill="#F5E6C8" letter-spacing="0.5" class="gr-text">στο Ελληνικό App Store</text>
-              </svg>
-            </div>
           </div>
 
           <p class="discover-line">DISCOVER · PLAY · LEARN</p>
@@ -1034,66 +1033,251 @@
 
       <div class="collection-header">
         <p class="section-label">
-          <span class="en-text">Coming Very Soon</span>
-          <span class="gr-text">Έρχονται Άμεσα</span>
+          <span class="en-text">Available Now</span>
+          <span class="gr-text">Διαθέσιμες Τώρα</span>
         </p>
         <h2>
           <span class="en-text">The Birigogo Collection</span>
           <span class="gr-text">Η Συλλογή Birigogo</span>
         </h2>
         <p style="max-width:600px; margin:16px auto 0; font-size:15px; color:var(--sand-dark); opacity:0.8;">
-          <span class="en-text">Ten more ancient tragedies and comedies — arriving soon. Available in Greek and English, with more languages added continuously.</span>
-          <span class="gr-text">Δέκα ακόμα αρχαίες τραγωδίες και κωμωδίες — έρχονται άμεσα. Σε ελληνικά και αγγλικά, με περισσότερες γλώσσες να προστίθενται συνεχώς.</span>
+          <span class="en-text">Ten ancient tragedies and comedies, by Aeschylus, Sophocles, Euripides and Aristophanes. Narrated, illustrated, interactive. Available in Greek and English, with more languages added continuously.</span>
+          <span class="gr-text">Δέκα αρχαίες τραγωδίες και κωμωδίες, του Αισχύλου, του Σοφοκλή, του Ευριπίδη και του Αριστοφάνη. Με αφήγηση, εικόνα και διάδραση. Σε ελληνικά και αγγλικά, με περισσότερες γλώσσες συνεχώς.</span>
         </p>
       </div>
 
-      <div class="collection-grid">
-        <div class="collection-item">
-          <div class="author">HOMER</div>
-          <div style="font-family:var(--font-head); font-size:13px; color:var(--white);">
-            <span class="en-text">The Odyssey</span><span class="gr-text">Η Οδύσσεια</span>
-          </div>
-          <div class="available-tag">
-            <span class="en-text">AVAILABLE NOW</span><span class="gr-text">ΔΙΑΘΕΣΙΜΗ</span>
-          </div>
-        </div>
-        <div class="collection-item">
-          <div class="author">ARISTOPHANES</div>
-          <div style="font-family:var(--font-head); font-size:13px; color:var(--white);">
-            <span class="en-text">The Birds</span><span class="gr-text">Οι Όρνιθες</span>
-          </div>
-          <div class="available-tag">
-            <span class="en-text">AVAILABLE NOW</span><span class="gr-text">ΔΙΑΘΕΣΙΜΟΙ</span>
-          </div>
-        </div>
-        <div class="collection-item">
-          <div class="author">SOPHOCLES</div>
-          <div style="font-family:var(--font-head); font-size:13px; color:var(--white);">
-            <span class="en-text">Tragedies</span><span class="gr-text">Τραγωδίες</span>
-          </div>
-          <div class="coming-tag">
-            <span class="en-text">COMING SOON</span><span class="gr-text">ΕΡΧΕΤΑΙ</span>
-          </div>
-        </div>
-        <div class="collection-item">
-          <div class="author">EURIPIDES</div>
-          <div style="font-family:var(--font-head); font-size:13px; color:var(--white);">
-            <span class="en-text">Tragedies</span><span class="gr-text">Τραγωδίες</span>
-          </div>
-          <div class="coming-tag">
-            <span class="en-text">COMING SOON</span><span class="gr-text">ΕΡΧΕΤΑΙ</span>
-          </div>
-        </div>
-        <div class="collection-item">
-          <div class="author">AESCHYLUS</div>
-          <div style="font-family:var(--font-head); font-size:13px; color:var(--white);">
-            <span class="en-text">Tragedies</span><span class="gr-text">Τραγωδίες</span>
-          </div>
-          <div class="coming-tag">
-            <span class="en-text">COMING SOON</span><span class="gr-text">ΕΡΧΕΤΑΙ</span>
-          </div>
+      <!-- APPS:START (παράγεται από build_apps.py — μην το αλλάζεις με το χέρι) -->
+      <div class="poet-group">
+        <p class="poet-name"><span class="en-text">AESCHYLUS</span><span class="gr-text">ΑΙΣΧΎΛΟΣ</span></p>
+        <div class="app-grid">
+          <article class="app-card" id="app-prometheus">
+            <button class="app-feature" onclick="openGallery('prometheus')" aria-label="Prometheus Bound — screenshots">
+              <img class="en-text" src="images/apps/prometheus/feature_EN.jpg" alt="Prometheus Bound by Aeschylus" loading="lazy">
+              <img class="gr-text" src="images/apps/prometheus/feature_GR.jpg" alt="Προμηθέας Δεσμώτης — Αισχύλος" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/prometheus.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Prometheus Bound</span><span class="gr-text">Προμηθέας Δεσμώτης</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">The Titan who gave fire to humans. Aeschylus&#x27; Prometheus Bound, the tragedy of defiance and freedom, comes alive in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Ο Τιτάνας που έδωσε τη φωτιά στους ανθρώπους. Ο Προμηθέας Δεσμώτης του Αισχύλου, η τραγωδία της ανυπακοής και της ελευθερίας, ζωντανεύει στα χέρια σου.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6841659238" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.PrometheusBound" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-persians">
+            <button class="app-feature" onclick="openGallery('persians')" aria-label="The Persians — screenshots">
+              <img class="en-text" src="images/apps/persians/feature_EN.jpg" alt="The Persians by Aeschylus" loading="lazy">
+              <img class="gr-text" src="images/apps/persians/feature_GR.jpg" alt="Πέρσες — Αισχύλος" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/persians.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">The Persians</span><span class="gr-text">Πέρσες</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">The mightiest fleet in the world lies at the bottom of the sea, and a queen waits for news. Aeschylus&#x27; Persians in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Σούσα, η καρδιά της περσικής αυτοκρατορίας. Μια βασίλισσα περιμένει νέα για τον στρατό του γιου της, και τα νέα, όταν έρχονται, είναι μια καταστροφή.</span></p>
+              <div class="store-buttons app-stores">
+                <span class="store-btn apple store-soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Coming soon</span><span class="gr-text">Σύντομα</span></span><span>App Store</span></div></span>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.Persians" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
+      <div class="poet-group">
+        <p class="poet-name"><span class="en-text">SOPHOCLES</span><span class="gr-text">ΣΟΦΟΚΛΉΣ</span></p>
+        <div class="app-grid">
+          <article class="app-card" id="app-antigone">
+            <button class="app-feature" onclick="openGallery('antigone')" aria-label="Antigone — screenshots">
+              <img class="en-text" src="images/apps/antigone/feature_EN.jpg" alt="Antigone by Sophocles" loading="lazy">
+              <img class="gr-text" src="images/apps/antigone/feature_GR.jpg" alt="Αντιγόνη — Σοφοκλής" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/antigone.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Antigone</span><span class="gr-text">Αντιγόνη</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">One girl against a king. Sophocles&#x27; Antigone, the tragedy that has asked for 2,500 years what is just, comes alive in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Μια κοπέλα απέναντι σε έναν βασιλιά. Η Αντιγόνη του Σοφοκλή, η τραγωδία που ρωτά εδώ και 2.500 χρόνια τι είναι δίκαιο, ζωντανεύει στα χέρια σου, με αφήγηση και εικόνα.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6840135401" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.Antigone" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-oedipus">
+            <button class="app-feature" onclick="openGallery('oedipus')" aria-label="Oedipus Rex — screenshots">
+              <img class="en-text" src="images/apps/oedipus/feature_EN.jpg" alt="Oedipus Rex by Sophocles" loading="lazy">
+              <img class="gr-text" src="images/apps/oedipus/feature_GR.jpg" alt="Οιδίπους Τύραννος — Σοφοκλής" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/oedipus.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Oedipus Rex</span><span class="gr-text">Οιδίπους Τύραννος</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">A king who saved his city. A truth he cannot escape. Sophocles&#x27; Oedipus Rex. Aristotle&#x27;s model of tragedy comes alive in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Ένας βασιλιάς που έσωσε την πόλη του. Μια αλήθεια καλά κρυμμένη. Ο Οιδίπους Τύραννος του Σοφοκλή. Η τραγωδία-πρότυπο του Αριστοτέλη ζωντανεύει στα χέρια σου.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6841624703" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.Oedipus" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="poet-group">
+        <p class="poet-name"><span class="en-text">EURIPIDES</span><span class="gr-text">ΕΥΡΙΠΊΔΗΣ</span></p>
+        <div class="app-grid">
+          <article class="app-card" id="app-medea">
+            <button class="app-feature" onclick="openGallery('medea')" aria-label="Medea — screenshots">
+              <img class="en-text" src="images/apps/medea/feature_EN.jpg" alt="Medea by Euripides" loading="lazy">
+              <img class="gr-text" src="images/apps/medea/feature_GR.jpg" alt="Μήδεια — Ευριπίδης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/medea.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Medea</span><span class="gr-text">Μήδεια</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">Betrayed and alone in a foreign city, a woman turns love into revenge. Euripides&#x27; Medea, alive after 2,400 years and in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Μια γυναίκα προδομένη, μόνη σε ξένη πόλη. Η Μήδεια του Ευριπίδη, η τραγωδία που συγκλονίζει εδώ και 2.400 χρόνια, ζωντανεύει στα χέρια σου, με αφήγηση και εικόνα.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6841698613" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.Medea" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-helen">
+            <button class="app-feature" onclick="openGallery('helen')" aria-label="Helen — screenshots">
+              <img class="en-text" src="images/apps/helen/feature_EN.jpg" alt="Helen by Euripides" loading="lazy">
+              <img class="gr-text" src="images/apps/helen/feature_GR.jpg" alt="Ελένη — Ευριπίδης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/helen.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Helen</span><span class="gr-text">Ελένη</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">Troy burned for a phantom. The real Helen waits in Egypt, faithful, for Menelaus. Euripides&#x27; Helen in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Η Τροία κάηκε για ένα είδωλο. Η αληθινή Ελένη περιμένει πιστή στην Αίγυπτο. Η Ελένη του Ευριπίδη ζωντανεύει στα χέρια σου, με αφήγηση και εικόνα.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6844517156" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <span class="store-btn google store-soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Coming soon</span><span class="gr-text">Σύντομα</span></span><span>Google Play</span></div></span>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-bacchae">
+            <button class="app-feature" onclick="openGallery('bacchae')" aria-label="The Bacchae — screenshots">
+              <img class="en-text" src="images/apps/bacchae/feature_EN.jpg" alt="The Bacchae by Euripides" loading="lazy">
+              <img class="gr-text" src="images/apps/bacchae/feature_GR.jpg" alt="Βάκχες — Ευριπίδης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/bacchae.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">The Bacchae</span><span class="gr-text">Βάκχες</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek tragedy comes alive</span><span class="gr-text">Η αρχαία τραγωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">A god returns to his city in disguise, and a king refuses to believe. Euripides&#x27; Bacchae, alive after 2,400 years and in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Ένας θεός γυρίζει μεταμφιεσμένος στην πόλη του και ένας βασιλιάς αρνείται να τον πιστέψει. Οι Βάκχες του Ευριπίδη ζωντανεύουν στα χέρια σου, με αφήγηση και εικόνα.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6843903767" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <span class="store-btn google store-soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Coming soon</span><span class="gr-text">Σύντομα</span></span><span>Google Play</span></div></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="poet-group">
+        <p class="poet-name"><span class="en-text">ARISTOPHANES</span><span class="gr-text">ΑΡΙΣΤΟΦΆΝΗΣ</span></p>
+        <div class="app-grid">
+          <article class="app-card" id="app-peace">
+            <button class="app-feature" onclick="openGallery('peace')" aria-label="Peace — screenshots">
+              <img class="en-text" src="images/apps/peace/feature_EN.jpg" alt="Peace by Aristophanes" loading="lazy">
+              <img class="gr-text" src="images/apps/peace/feature_GR.jpg" alt="Ειρήνη — Αριστοφάνης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/peace.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Peace</span><span class="gr-text">Ειρήνη</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek comedy comes alive</span><span class="gr-text">Η αρχαία κωμωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">A farmer flies to Olympus on a giant beetle. Aristophanes&#x27; Peace, the comedy that has laughed at war for 2,400 years, comes alive in your hands.</span><span class="gr-text">Ένας αμπελουργός πετά στον Όλυμπο με ένα πελώριο σκαθάρι. Η Ειρήνη του Αριστοφάνη, η κωμωδία που γελά με τον πόλεμο εδώ και 2.400 χρόνια, ζωντανεύει στα χέρια σου.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6837496436" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <a href="https://play.google.com/store/apps/details?id=com.Birigogo.Peace" class="store-btn google" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Get it on</span><span class="gr-text">Διαθέσιμο στο</span></span><span>Google Play</span></div></a>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-frogs">
+            <button class="app-feature" onclick="openGallery('frogs')" aria-label="The Frogs — screenshots">
+              <img class="en-text" src="images/apps/frogs/feature_EN.jpg" alt="The Frogs by Aristophanes" loading="lazy">
+              <img class="gr-text" src="images/apps/frogs/feature_GR.jpg" alt="Βάτραχοι — Αριστοφάνης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/frogs.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">The Frogs</span><span class="gr-text">Βάτραχοι</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek comedy comes alive</span><span class="gr-text">Η αρχαία κωμωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">Athens has lost its great poets, so Dionysus goes down to Hades to bring one back. Aristophanes&#x27; Frogs in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Η Αθήνα έμεινε χωρίς μεγάλους ποιητές και ο Διόνυσος κατεβαίνει στον Άδη να φέρει πίσω έναν. Οι Βάτραχοι του Αριστοφάνη ζωντανεύουν στα χέρια σου.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6844712408" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <span class="store-btn google store-soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Coming soon</span><span class="gr-text">Σύντομα</span></span><span>Google Play</span></div></span>
+              </div>
+            </div>
+          </article>
+          <article class="app-card" id="app-plutus">
+            <button class="app-feature" onclick="openGallery('plutus')" aria-label="Plutus — screenshots">
+              <img class="en-text" src="images/apps/plutus/feature_EN.jpg" alt="Plutus by Aristophanes" loading="lazy">
+              <img class="gr-text" src="images/apps/plutus/feature_GR.jpg" alt="Πλούτος — Αριστοφάνης" loading="lazy">
+              <span class="app-shots-tag"><span class="en-text">Screenshots</span><span class="gr-text">Εικόνες</span> ▸</span>
+            </button>
+            <div class="app-body">
+              <div class="app-head">
+                <img class="app-icon" src="library/icons/plutus.png" alt="" loading="lazy">
+                <div>
+                  <h3 class="app-title"><span class="en-text">Plutus</span><span class="gr-text">Πλούτος</span></h3>
+                  <p class="app-kind"><span class="en-text">Greek comedy comes alive</span><span class="gr-text">Η αρχαία κωμωδία ζωντανεύει</span></p>
+                </div>
+              </div>
+              <p class="app-promo"><span class="en-text">A poor farmer meets a blind old man: Plutus, god of wealth. What if he could see again? Aristophanes&#x27; comedy in your hands: narrated, illustrated, interactive.</span><span class="gr-text">Ένας φτωχός Αθηναίος βρίσκει έναν τυφλό γέρο: τον Πλούτο, τον θεό του πλούτου. Κι αν ξαναβρεί το φως του; Η κωμωδία του Αριστοφάνη ζωντανεύει στα χέρια σου.</span></p>
+              <div class="store-buttons app-stores">
+                <a href="https://apps.apple.com/app/id6845135558" class="store-btn apple" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg><div class="store-btn-label"><span><span class="en-text">Download on the</span><span class="gr-text">Κατέβασε από</span></span><span>App Store</span></div></a>
+                <span class="store-btn google store-soon" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.23 1.2.06L15.93 12 4.38.18c-.4-.17-.83-.15-1.2.06C2.46.66 2 1.39 2 2.2v19.6c0 .81.46 1.54 1.18 1.96zM17.34 13.41l2.69 2.69-9.26 5.34 6.57-8.03zm2.85-3.76L17.34 10.6 10.77 2.56l9.42 5.44c.8.46.8 1.19 0 1.65zM5.97 1.55l10.09 10.09-2.43 2.43L5.97 1.55z"/></svg><div class="store-btn-label"><span><span class="en-text">Coming soon</span><span class="gr-text">Σύντομα</span></span><span>Google Play</span></div></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+      <!-- APPS:END -->
 
       <!-- VIDEO TRAILER -->
       <p class="video-title">
@@ -1178,24 +1362,13 @@
   </footer>
 
 
-  <!-- ═══ GOOGLE PLAY MODAL ════════════════════════════════════ -->
-  <div class="modal-overlay" id="googlePlayModal" onclick="closeGooglePlayModal(event)">
-    <div class="modal-box">
-      <button class="modal-close" onclick="closeGooglePlayModal()">&times;</button>
-      <div class="modal-icon">▶</div>
-      <h3>
-        <span class="en-text">Coming to Google Play</span>
-        <span class="gr-text">Σύντομα στο Google Play</span>
-      </h3>
-      <p>
-        <span class="en-text">The app is currently available on the App Store. Google Play is coming very soon — stay tuned.</span>
-        <span class="gr-text">Η εφαρμογή είναι ήδη διαθέσιμη στο App Store. Το Google Play έρχεται πολύ σύντομα.</span>
-      </p>
-      <div class="modal-tag">
-        <span class="en-text">COMING SOON · ΕΡΧΕΤΑΙ ΣΥΝΤΟΜΑ</span>
-        <span class="gr-text">ΕΡΧΕΤΑΙ ΣΥΝΤΟΜΑ · COMING SOON</span>
-      </div>
-    </div>
+  <!-- ═══ GALLERY (Συλλογή) ══════════════════════════════ -->
+  <div class="gallery" id="gallery" onclick="if(event.target===this)closeGallery()">
+    <button class="g-close" onclick="closeGallery()" aria-label="Close">&times;</button>
+    <button class="g-prev" onclick="galStep(-1)" aria-label="Previous">&#8592;</button>
+    <img id="galImg" alt="">
+    <button class="g-next" onclick="galStep(1)" aria-label="Next">&#8594;</button>
+    <div class="g-count" id="galCount"></div>
   </div>
 
   <!-- ═══ JAVASCRIPT ══════════════════════════════════════════ -->
@@ -1218,6 +1391,24 @@
       document.head.appendChild(style);
     })();
 
+
+
+    /* ── GALLERY (Συλλογή) ── */
+    const gal = { app: null, i: 1, n: 8 };
+    function galShow() {
+      const L = document.body.classList.contains('lang-gr') ? 'GR' : 'EN';
+      document.getElementById('galImg').src = `images/apps/${gal.app}/s_${L}_${gal.i}.jpg`;
+      document.getElementById('galCount').textContent = `${gal.i} / ${gal.n}`;
+    }
+    function openGallery(app) { gal.app = app; gal.i = 1; galShow(); document.getElementById('gallery').classList.add('open'); }
+    function closeGallery() { document.getElementById('gallery').classList.remove('open'); }
+    function galStep(d) { gal.i = ((gal.i - 1 + d + gal.n) % gal.n) + 1; galShow(); }
+    document.addEventListener('keydown', e => {
+      if (!document.getElementById('gallery').classList.contains('open')) return;
+      if (e.key === 'Escape') closeGallery();
+      if (e.key === 'ArrowRight') galStep(1);
+      if (e.key === 'ArrowLeft') galStep(-1);
+    });
 
     /* ── SLIDER ── */
     const sliderState = {};
@@ -1268,22 +1459,6 @@
 
     addSwipe('odysseyTrack', 'odysseyDots');
 
-    /* ── GOOGLE PLAY MODAL ── */
-    function openGooglePlayModal() {
-      document.getElementById('googlePlayModal').classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeGooglePlayModal(e) {
-      if (!e || e.target === document.getElementById('googlePlayModal')) {
-        document.getElementById('googlePlayModal').classList.remove('open');
-        document.body.style.overflow = '';
-      }
-    }
-
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') closeGooglePlayModal();
-    });
   </script>
 
   <!-- ─── COOKIE BANNER ─────────────────────────────────── -->
