@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "titles": [
   {
    "id": "odyssey",
@@ -175,10 +175,10 @@
    "agr": "ΑΡΙΣΤΟΦΑΝΗΣ",
    "aen": "ARISTOPHANES",
    "icon": "https://birigogo.gr/library/icons/plutus.png",
-   "apple": "",
-   "android": "",
+   "apple": "6845135558",
+   "android": "com.Birigogo.Plutus",
    "scheme": "birigogo-plutus",
-   "status": "soon",
+   "status": "available",
    "no": [
     "GR",
     "GRC"
