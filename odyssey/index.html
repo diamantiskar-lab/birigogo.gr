@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Odyssey by Homer — Interactive App | Birigogo</title>
+<meta name="description" content="Homer's Odyssey as an illustrated interactive app: story, games and quizzes. Holiday challenge until 6 January. App Store and Google Play.">
+<meta property="og:title" content="The Odyssey by Homer — Interactive App">
+<meta property="og:description" content="Sail home to Ithaca this holiday season and win the gold badge.">
+<meta property="og:image" content="https://www.birigogo.gr/images/od_header_ship.jpg">
+<meta property="og:url" content="https://www.birigogo.gr/odyssey/">
+<link rel="canonical" href="https://www.birigogo.gr/odyssey/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--dark:#0B1D26;--teal:#3AABAA;--terra:#E05A3A;--gold:#E8913F;--sand:#F5E6C8;--sand-dark:#D4C8A8;--head:'Cinzel',serif;--body:'Lato',sans-serif}
+body{background:var(--dark);color:var(--sand);font:16px/1.65 var(--body)}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;position:absolute;top:0;left:0;right:0;z-index:5}
+header img{height:32px;width:auto}
+.lang{display:flex;gap:4px;background:rgba(11,29,38,.6);border-radius:20px;padding:3px}
+.lang button{background:none;border:0;color:var(--sand-dark);font:700 11px var(--head);letter-spacing:1px;padding:5px 12px;border-radius:16px;cursor:pointer}
+.lang button.on{background:var(--terra);color:#fff}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:90px 20px 48px;background:url('/images/od_header_ship.jpg') center 30%/cover no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,29,38,.15) 0%,rgba(11,29,38,.55) 55%,var(--dark) 100%)}
+.hero>div{position:relative;max-width:760px}
+.badge{display:inline-block;background:var(--terra);color:#fff;font:700 12px var(--head);letter-spacing:2px;padding:6px 14px;border-radius:20px;margin-bottom:16px}
+h1{font:900 clamp(32px,6vw,58px)/1.1 var(--head);color:#fff;letter-spacing:1px}
+.sub{font-size:clamp(17px,2.4vw,21px);margin:14px auto 26px;max-width:620px}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:12px;font:700 15px var(--body);border:2px solid var(--sand);min-width:220px;justify-content:center}
+.btn.primary{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn svg{width:22px;height:22px;fill:currentColor}
+.note{font-size:13px;color:var(--sand-dark);margin-top:14px}
+section{max-width:1040px;margin:0 auto;padding:56px 20px}
+h2{font:700 clamp(22px,3.4vw,32px) var(--head);color:#fff;text-align:center;margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:rgba(255,255,255,.05);border:1px solid rgba(58,171,170,.25);border-radius:14px;padding:20px}
+.card h3{font:700 16px var(--head);color:var(--gold);margin-bottom:6px}
+.shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}@media(max-width:640px){.shots{grid-template-columns:1fr}}
+.shots img{border-radius:12px;aspect-ratio:16/9;object-fit:cover}
+.challenge{background:linear-gradient(135deg,#0A2530,#12394a);border-radius:18px;text-align:center;padding:40px 24px}
+.challenge p{max-width:640px;margin:0 auto 22px}
+footer{text-align:center;padding:36px 20px 48px;color:var(--sand-dark);font-size:13px}
+footer a{color:var(--teal)}
+[data-el]{display:none}
+html[lang=el] [data-en]{display:none}
+html[lang=el] [data-el]{display:revert}
+@media(max-width:560px){.btn{min-width:0;width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <a href="/"><img src="/images/logo.png" alt="Birigogo"></a>
+  <div class="lang"><button id="b-en" onclick="setLang('en')">EN</button><button id="b-el" onclick="setLang('el')">ΕΛ</button></div>
+</header>
+
+<div class="hero"><div>
+  <span class="badge"><span data-en>HOLIDAY CHALLENGE · UNTIL 6 JANUARY</span><span data-el>ΓΙΟΡΤΙΝΗ ΠΡΟΚΛΗΣΗ · ΕΩΣ 6 ΙΑΝΟΥΑΡΙΟΥ</span></span>
+  <h1><span data-en>The Odyssey by Homer</span><span data-el>Η Οδύσσεια του Ομήρου</span></h1>
+  <p class="sub"><span data-en>The greatest journey ever told, as an illustrated interactive app. Sail home to Ithaca and win the gold badge.</span><span data-el>Το μεγαλύτερο ταξίδι που ειπώθηκε ποτέ, σε μια εικονογραφημένη διαδραστική εφαρμογή. Ταξίδεψε ως την Ιθάκη και κέρδισε το χρυσό μετάλλιο.</span></p>
+  <div class="ctas" id="ctas"></div>
+  <p class="note"><span data-en>Free to start · English and Greek · iPhone, iPad and Android</span><span data-el>Δωρεάν ξεκίνημα · Ελληνικά και αγγλικά · iPhone, iPad και Android</span></p>
+</div></div>
+
+<section>
+  <h2><span data-en>What's inside</span><span data-el>Τι θα βρεις</span></h2>
+  <div class="grid">
+    <div class="card"><h3><span data-en>The whole epic</span><span data-el>Όλο το έπος</span></h3><p><span data-en>Troy, the Cyclops, Circe, the Sirens, Scylla and the return to Ithaca, page by page.</span><span data-el>Τροία, Κύκλωπας, Κίρκη, Σειρήνες, Σκύλλα και η επιστροφή στην Ιθάκη, σελίδα σελίδα.</span></p></div>
+    <div class="card"><h3><span data-en>Play and discover</span><span data-el>Παίζεις και ανακαλύπτεις</span></h3><p><span data-en>Tap the scenes, find hidden actions and bring every page to life.</span><span data-el>Αγγίζεις τις σκηνές, βρίσκεις κρυφές δράσεις και ζωντανεύεις κάθε σελίδα.</span></p></div>
+    <div class="card"><h3><span data-en>Tips and quizzes</span><span data-el>Tips και κουίζ</span></h3><p><span data-en>Short tips and quizzes that make the classic stick, for kids and adults.</span><span data-el>Σύντομα tips και κουίζ που κάνουν το κλασικό κείμενο να μένει, για μικρούς και μεγάλους.</span></p></div>
+    <div class="card"><h3><span data-en>Original art and music</span><span data-el>Πρωτότυπη εικόνα και μουσική</span></h3><p><span data-en>Hand-made illustration, narration and an original score, made in Greece.</span><span data-el>Πρωτότυπη εικονογράφηση, αφήγηση και μουσική, φτιαγμένα στην Ελλάδα.</span></p></div>
+  </div>
+</section>
+
+<section>
+  <div class="shots">
+    <img src="/images/od_cyclops.jpg" alt="Polyphemus the Cyclops">
+    <img src="/images/od_sirens.jpg" alt="The Sirens">
+    <img src="/images/od_scylla.jpg" alt="Scylla">
+    <img src="/images/od_gods.jpg" alt="The gods of Olympus">
+  </div>
+</section>
+
+<section>
+  <div class="challenge" style="background:linear-gradient(rgba(11,29,38,.72),rgba(11,29,38,.82)),url('/images/od_header_ithaca.jpg') center/cover">
+    <h2><span data-en>A gift that lasts</span><span data-el>Ένα δώρο που μένει</span></h2>
+    <p><span data-en>Holiday challenge from 18 December to 6 January: complete the journey and earn the gold badge. On iPhone and iPad the full unlock can be shared with your family.</span><span data-el>Γιορτινή πρόκληση από 18 Δεκεμβρίου έως 6 Ιανουαρίου: ολοκλήρωσε το ταξίδι και κέρδισε το χρυσό μετάλλιο. Σε iPhone και iPad το πλήρες ξεκλείδωμα μοιράζεται με την οικογένεια.</span></p>
+    <div class="ctas" id="ctas2"></div>
+  </div>
+</section>
+
+<footer>
+  <p><span data-en>More from Birigogo: The Birds by Aristophanes and ten ancient Greek dramas.</span><span data-el>Από την Birigogo: Οι Όρνιθες του Αριστοφάνη και δέκα αρχαία δράματα.</span> <a href="/">birigogo.gr</a></p>
+  <p style="margin-top:8px"><a href="/politiki-aporritou/">Πολιτική απορρήτου</a> · <a href="/en/privacy-policy/">Privacy policy</a></p>
+</footer>
+
+<script>
+(function(){
+  var IOS='https://apps.apple.com/app/id6793947556';
+  var PLAY='https://play.google.com/store/apps/details?id=com.DigitalInnovations.Odyssey';
+  var q=new URLSearchParams(location.search);
+  // pass campaign parameters on to the stores
+  var src=q.get('utm_source')||'birigogo_gr', med=q.get('utm_medium')||'web', cmp=q.get('utm_campaign')||'odyssey_page';
+  var ref='utm_source='+src+'&utm_medium='+med+'&utm_campaign='+cmp;
+  var playUrl=PLAY+'&referrer='+encodeURIComponent(ref);
+  var iosUrl=IOS+'?ct='+encodeURIComponent((src+'_'+cmp).slice(0,100));
+  var ua=navigator.userAgent||'';
+  var isIOS=/iPhone|iPad|iPod/.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  var isAndroid=/Android/.test(ua);
+  var apple='<svg viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8 2.3-1.3 3.1-2.5c1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></svg>';
+  var play='<svg viewBox="0 0 24 24"><path d="M3.6 2.3 13.8 12 3.6 21.7c-.4-.2-.6-.6-.6-1.1V3.4c0-.5.2-.9.6-1.1zm11.3 10.8 2.6 2.5-11.6 6.6 9-9.1zm0-2.2-9-9.1 11.6 6.6-2.6 2.5zm3.9-1.3 2.4 1.4c.8.5.8 1.6 0 2l-2.4 1.4-2.8-2.4 2.8-2.4z"/></svg>';
+  function b(url,icon,en,el,primary){return '<a class="btn'+(primary?' primary':'')+'" href="'+url+'" rel="noopener">'+icon+'<span data-en>'+en+'</span><span data-el>'+el+'</span></a>';}
+  var a=b(iosUrl,apple,'App Store · iPhone & iPad','App Store · iPhone & iPad',isIOS);
+  var g=b(playUrl,play,'Google Play · Android','Google Play · Android',isAndroid);
+  var html=isAndroid?(g+a):(a+g);
+  document.getElementById('ctas').innerHTML=html;
+  document.getElementById('ctas2').innerHTML=html;
+  // optional direct jump to the right store for ad links: ?go=1
+  if(q.get('go')==='1'){ if(isIOS) location.replace(iosUrl); else if(isAndroid) location.replace(playUrl); }
+})();
+function setLang(l){
+  document.documentElement.lang=l;
+  document.getElementById('b-en').className=l==='en'?'on':'';
+  document.getElementById('b-el').className=l==='el'?'on':'';
+  try{localStorage.setItem('bg_lang',l);}catch(e){}
+}
+(function(){
+  var l=new URLSearchParams(location.search).get('lang');
+  if(!l){try{l=localStorage.getItem('bg_lang');}catch(e){}}
+  if(!l){l=(navigator.language||'').toLowerCase().indexOf('el')===0?'el':'en';}
+  setLang(l==='el'?'el':'en');
+})();
+</script>
+</body>
+</html>
